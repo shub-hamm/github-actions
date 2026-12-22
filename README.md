@@ -4,4 +4,4 @@
 
 ## 1 . workflows
 
-To create a Github action workflow we need a flolder called `github/workflows`
+To create a Github action workflow we need a flolder called `.github/workflows`
