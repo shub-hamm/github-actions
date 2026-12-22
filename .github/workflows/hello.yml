@@ -1,0 +1,24 @@
+# workflow 
+# sholud have name
+name: Hello
+
+# on tell us when work flow is run 
+on:
+  workflow_dispatch: 
+# job 
+# sholud be inside workflow
+
+jobs:
+# say hello is first job 
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+    - name: say hello to everyone
+      run: echo "hello friends" 
+      
+      
+# step
+# sholud be inside job
+
+# Action
+# sholud be inside step
